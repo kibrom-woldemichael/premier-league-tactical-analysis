@@ -1,0 +1,60 @@
+{
+  "summary": [
+    {
+      "team": "Arsenal",
+      "shots": 25,
+      "xg": 2.7460862649999997,
+      "goals": 2,
+      "passes": 737,
+      "completed_passes": 624,
+      "pass_completion": 0.8466757123473542,
+      "pressures": 139,
+      "pressures_attacking_60": 91,
+      "opposition_passes_own_60": 215,
+      "opposition_passes_per_pressure": 2.3626373626373627
+    },
+    {
+      "team": "Leicester City",
+      "shots": 7,
+      "xg": 1.100948506,
+      "goals": 1,
+      "passes": 307,
+      "completed_passes": 176,
+      "pass_completion": 0.5732899022801303,
+      "pressures": 200,
+      "pressures_attacking_60": 104,
+      "opposition_passes_own_60": 384,
+      "opposition_passes_per_pressure": 3.6923076923076925
+    }
+  ],
+  "dismissal_phases": [
+    {
+      "phase": "Before dismissal",
+      "team": "Arsenal",
+      "shots": 7,
+      "xg": 0.6439462029999999
+    },
+    {
+      "phase": "Before dismissal",
+      "team": "Leicester City",
+      "shots": 5,
+      "xg": 1.057753067
+    },
+    {
+      "phase": "After dismissal",
+      "team": "Arsenal",
+      "shots": 18,
+      "xg": 2.102140062
+    },
+    {
+      "phase": "After dismissal",
+      "team": "Leicester City",
+      "shots": 2,
+      "xg": 0.043195439
+    }
+  ],
+  "match_id": 3754261,
+  "first_sub_event_index": 1878,
+  "dismissal_event_index": 2203,
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb"
+}

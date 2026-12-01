@@ -1,0 +1,22 @@
+// Create each measure individually on Events. Tested formulas require Desktop validation.
+Shots = CALCULATE(COUNTROWS(Events), Events[type] = "Shot")
+
+Expected Goals = SUM(Events[xg])
+
+Shot Goals = CALCULATE(COUNTROWS(Events), Events[type] = "Shot", Events[shot_outcome] = "Goal")
+
+Pass Attempts = CALCULATE(COUNTROWS(Events), Events[type] = "Pass")
+
+Completed Passes = CALCULATE(SUM(Events[pass_complete]), Events[type] = "Pass")
+
+Pass Completion = DIVIDE([Completed Passes], [Pass Attempts])
+
+Pressure Events = CALCULATE(COUNTROWS(Events), Events[type] = "Pressure")
+
+Cumulative xG =
+VAR CurrentElapsed = MAX(Events[elapsed_minute])
+RETURN
+    CALCULATE(
+        [Expected Goals],
+        FILTER(ALL(Events[elapsed_minute]), Events[elapsed_minute] <= CurrentElapsed)
+    )
